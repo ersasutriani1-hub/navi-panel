@@ -1,7 +1,7 @@
 {
-  "name": "Viza Panel",
-  "short_name": "Viza Panel",
-  "description": "Panel developer Viza: user, room, gift, game, dan pengaturan aplikasi.",
+  "name": "Navi Party Panel",
+  "short_name": "Navi Party Panel",
+  "description": "Panel developer Navi Party: user, room, gift, game, dan pengaturan aplikasi.",
   "lang": "id",
   "dir": "ltr",
   "start_url": "./",
